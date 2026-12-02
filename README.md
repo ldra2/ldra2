@@ -47,5 +47,8 @@ I am a Computer Science and Cybersecurity student with an **Associate of Arts (A
 
 ### Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reyesarias)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ldra2)
+
+- **LinkedIn**: [linkedin.com/in/reyesarias](https://www.linkedin.com/in/reyesarias)
 - **GitHub**: [github.com/ldra2](https://github.com/ldra2)
-<!-- Optional: Add your LinkedIn URL and preferred email here -->

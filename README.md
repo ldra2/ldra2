@@ -39,7 +39,7 @@ I am a Computer Science and Cybersecurity student with an **Associate of Arts (A
 | :--- | :--- | :--- |
 | [**cmsc330-scene-parser-java**](https://github.com/ldra2/cmsc330-scene-parser-java) | Java, Swing/AWT | Recursive-descent lexer/parser for a custom scene DSL rendering geometric primitives (`CMSC 330`). |
 | [**cmsc330-expression-interpreter-cpp**](https://github.com/ldra2/cmsc330-expression-interpreter-cpp) | C++ | Recursive-descent AST expression evaluator supporting unary, binary, ternary, and quaternary operators (`CMSC 330`). |
-| [**java-data-structures-algorithms**](https://github.com/ldra2/java-data-structures-algorithms) | Java, JavaFX, Swing | 6 projects: Stack Delimiter Matcher, Graph Traversal Visualizer (DFS/BFS/Cycles), NLP Analyzer, Time Intervals, OOP, GUI (`CMSC 315` / `215`). |
+| [**java-data-structures-algorithms**](https://github.com/ldra2/java-data-structures-algorithms) | Java, JavaFX, Swing | 7 projects: Stack Delimiter Matcher, BST Non-Leaves, Graph Traversal Visualizer (DFS/BFS/Cycles), NLP Analyzer, Time Intervals, OOP, GUI (`CMSC 315` / `215`). |
 | [**sql-database-design-cmsc320**](https://github.com/ldra2/sql-database-design-cmsc320) | Oracle SQL | Relational schema design, DDL/DML scripts, foreign-key constraints, and analytical queries (`CMSC 320`). |
 | [**python-security-and-apps**](https://github.com/ldra2/python-security-and-apps) | Python, Flask, NumPy, Matplotlib | NIST SP 800-63B password validator web app, SHA/salt hashing demo, matrix CLI, and U.S. States visualizer (`CYOP 300`). |
 
